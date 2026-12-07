@@ -2,7 +2,13 @@
 
 ![BIXSO Sourcing OS: real demo output of BIXSO Sourcing OS with fictional data](docs/media/bixso-sourcing-os.png)
 
-Governed workflows for small B2B trade. A buyer and a seller move a deal through 19 explicit state machines, from setting up an organisation to delivering an order. Every step records who acted, in which role, from which state to which state, and a SHA-256 receipt.
+**When a delivery date changes after an order is agreed, do the buyer and supplier both know what changed, who needs to act, and what happens next?**
+
+Cross-border trade asks buyers and suppliers to coordinate across different teams, systems, and time zones. From agreeing on what to buy to arranging shipment, confirming delivery, and handling delays, both sides need a shared record of their commitments.
+
+BIXSO is building **Sourcing OS** to help buyers and suppliers connect and work through cross-border orders together. The goal is to make each step clear: what has been agreed, who has authority to act, and how each side can trace important decisions. Access boundaries, separate approval roles, and traceable action receipts are part of the design.
+
+This open-source repository is a local reference implementation of 19 trade workflows, from setting up an organisation to delivering an order. The demo uses fictional data. We invite buyers, suppliers, and developers to test the rules and share where the workflow falls short, especially when shipping or delivery plans change.
 
 The rules are in code, not in a spreadsheet:
 
@@ -15,7 +21,7 @@ The rules are in code, not in a spreadsheet:
 ## Who it's for
 
 - **Builders:** teams building procurement, marketplace or B2B ordering software can reuse the 19 state machines, maker-checker approvals and the receipt chain instead of re-deriving them.
-- **Buyers and suppliers:** read [the 19 flows](#the-19-flows) and tell us which approval step your business actually uses.
+- **Buyers and suppliers:** read [the 19 flows](#the-19-flows) and tell us where your team needs a clearer handoff, approval, or record when an order changes.
 
 <!-- bixso-os-origin:start -->
 ## Where this comes from

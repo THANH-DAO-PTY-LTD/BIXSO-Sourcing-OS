@@ -15,10 +15,10 @@ You can [run the open-source demo](#try-it) on one computer, with fictional data
 The rules are in code, not in a spreadsheet:
 
 - **Maker-checker.** The person who submitted a demand, RFQ, award or contract cannot approve it.
-- **Lineage.** An RFQ needs a completed buyer demand. A quotation needs a released RFQ. Each later step needs the one before it to be completed.
+- **Lineage.** An RFQ needs a completed buyer demand. A quotation needs a released RFQ. Where a workflow has a prerequisite, the linked record must reach the required state.
 - **Independent signatures.** A contract countersignature must come from a different person, organisation and role from the first signer.
 - **Organisation boundaries.** The workflow checks record access against the organisation supplied to it. The local demo has no login and does not verify that identity.
-- **Safe retries.** Every write takes an idempotency key and an expected version, so a repeated or stale request cannot apply twice.
+- **Safe retries.** Workflow transitions use an idempotency key and the expected record version to prevent repeated changes and reject stale updates.
 
 ## Who it's for
 

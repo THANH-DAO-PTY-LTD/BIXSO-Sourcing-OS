@@ -2,27 +2,15 @@
 
 **Open-source workflows for buyers and suppliers trading across borders.**
 
-**When a delivery date changes after an order is agreed, do the buyer and supplier both know what changed, who needs to act, and what happens next?**
+**How many people have to keep a promise before an order from another country reaches your door?**
 
-Cross-border trade asks buyers and suppliers to coordinate across different teams, systems, and time zones. From agreeing on what to buy to arranging shipment, confirming delivery, and handling delays, both sides need a shared record of their commitments.
+A buyer and a supplier may agree on what to buy, when it should arrive and what happens if plans change. The longer the journey, the more often those commitments pass from one person to another. What would it take for both sides to keep working from the same agreement?
 
-BIXSO is building **Sourcing OS** to help buyers and suppliers connect and work through cross-border orders together. The goal is to make each step clear: what has been agreed, who has authority to act, and how each side can trace important decisions. Access boundaries, separate approval roles, and traceable action receipts are part of the design.
+The trouble often starts at a handoff. A supplier proposes a new date in a message, the buyer still works from an older document, and the people arranging delivery may not know which date was agreed. The questions are practical. Who can confirm the change? Where can both sides see the current commitment? What should happen while they are waiting for an answer?
 
-This open-source repository is a local reference implementation of 19 trade workflows, from setting up an organisation to delivering an order. The demo uses fictional data. We invite buyers, suppliers, and developers to test the rules and share where the workflow falls short, especially when shipping or delivery plans change.
+BIXSO is building **Sourcing OS** to give buyers and suppliers a shared way to work through those decisions, from agreeing terms to handling changes during delivery. The approach is to start with the business question, examine the workflow and then build a solution people can try. BIXSO is exploring how AI might summarise changes or spot missing information, while decisions stay with the people authorised to make them.
 
-## How BIXSO builds Sourcing OS
-
-- **Business model.** Start with what each side needs from the trade. Buyers need dependable supply and clear terms. Suppliers need clear orders and a way to communicate changes. A shared record makes it easier for both sides to see which commitments still hold.
-- **Business analysis.** Map each handoff into a workflow with a responsible role, required information and a record of the decision. When a delivery date slips, the workflow should show who can propose a new date, who needs to confirm it and which date is in effect.
-- **AI-assisted work.** BIXSO is exploring how AI could summarise changes, spot missing information and prepare a next step for review. People with the right authority still confirm changes. The local edition runs the workflow rules without an AI service.
-
-## What happens between placing an order and receiving it?
-
-Think of something you buy that comes from another country. Before it reaches you, someone has to find a supplier, agree on what will be delivered and make sure both sides know what to do when plans change. The order may be simple. Keeping everyone on the same page is often the harder part.
-
-Sourcing is the work behind that journey. Sourcing OS explores a simple idea: the people buying and selling should have a shared way to see what has been agreed and what needs to happen next.
-
-**Curious about the journey?** [Explore the trade workflows](#the-19-flows) or [try the local demo](#try-it). If you have ever waited for an order or received something different from what you expected, [tell us what you wish you had known earlier](https://github.com/THANH-DAO-PTY-LTD/BIXSO-Sourcing-OS/issues/new/choose). A fictional example is enough.
+This open-source edition is a local reference implementation of 19 trade workflows. The demo uses fictional data and follows a request through quotation acknowledgement. You can [explore the workflows](#the-19-flows), [run the demo](#try-it), or [share what you would want to know when an order changes](https://github.com/THANH-DAO-PTY-LTD/BIXSO-Sourcing-OS/issues/new/choose).
 
 **Work in buying or selling?** [Explore the trade workflows](#the-19-flows) and share a handoff your team handles differently.
 

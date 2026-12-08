@@ -2,19 +2,13 @@
 
 **Open-source workflows for buyers and suppliers trading across borders.**
 
-**How many people have to keep a promise before an order from another country reaches your door?**
+**Think of the last thing you ordered from another country. How many people had to keep a promise before it reached you?**
 
-A buyer and a supplier may agree on what to buy, when it should arrive and what happens if plans change. The longer the journey, the more often those commitments pass from one person to another. What would it take for both sides to keep working from the same agreement?
+A supplier proposes a new date. The buyer and the people arranging delivery still have the old one. Which date should everyone plan around, and who gets to confirm the change?
 
-The trouble often starts at a handoff. A supplier proposes a new date in a message, the buyer still works from an older document, and the people arranging delivery may not know which date was agreed. The questions are practical. Who can confirm the change? Where can both sides see the current commitment? What should happen while they are waiting for an answer?
+BIXSO is building **Sourcing OS** to help buyers and suppliers work from the same agreement, from setting terms to handling changes during delivery. The aim is to make it clear what changed, who can decide and what both sides should do next. We are exploring how AI might summarise changes or flag missing information for the people who make those decisions.
 
-BIXSO is building **Sourcing OS** to give buyers and suppliers a shared way to work through those decisions, from agreeing terms to handling changes during delivery. The approach is to start with the business question, examine the workflow and then build a solution people can try. BIXSO is exploring how AI might summarise changes or spot missing information, while decisions stay with the people authorised to make them.
-
-This open-source edition is a local reference implementation of 19 trade workflows. The demo uses fictional data and follows a request through quotation acknowledgement. You can [explore the workflows](#the-19-flows), [run the demo](#try-it), or [share what you would want to know when an order changes](https://github.com/THANH-DAO-PTY-LTD/BIXSO-Sourcing-OS/issues/new/choose).
-
-**Work in buying or selling?** [Explore the trade workflows](#the-19-flows) and share a handoff your team handles differently.
-
-**Building software?** [Run the local demo](#try-it) to see how a fictional buyer and supplier move from a request to an acknowledged quotation.
+You can [run the open-source demo](#try-it) on one computer, with fictional data and no accounts. It follows a buyer's request through to acknowledgement of a supplier's quote. **Ever had an order arrive late?** [Tell us what you wish you had known sooner](https://github.com/THANH-DAO-PTY-LTD/BIXSO-Sourcing-OS/issues/new/choose). A fictional example is enough.
 
 ![BIXSO Sourcing OS: real demo output of BIXSO Sourcing OS with fictional data](docs/media/bixso-sourcing-os.png)
 
@@ -23,7 +17,7 @@ The rules are in code, not in a spreadsheet:
 - **Maker-checker.** The person who submitted a demand, RFQ, award or contract cannot approve it.
 - **Lineage.** An RFQ needs a completed buyer demand. A quotation needs a released RFQ. Each later step needs the one before it to be completed.
 - **Independent signatures.** A contract countersignature must come from a different person, organisation and role from the first signer.
-- **Organisation isolation.** A record is visible only to the organisations named on it.
+- **Organisation boundaries.** The workflow checks record access against the organisation supplied to it. The local demo has no login and does not verify that identity.
 - **Safe retries.** Every write takes an idempotency key and an expected version, so a repeated or stale request cannot apply twice.
 
 ## Who it's for

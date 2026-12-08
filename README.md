@@ -1,21 +1,29 @@
 # BIXSO Sourcing OS
 
-![BIXSO Sourcing OS: real demo output of BIXSO Sourcing OS with fictional data](docs/media/bixso-sourcing-os.png)
+**Open-source workflows for buyers and suppliers trading across borders.**
 
-Governed workflows for small B2B trade. A buyer and a seller move a deal through 19 explicit state machines, from setting up an organisation to delivering an order. Every step records who acted, in which role, from which state to which state, and a SHA-256 receipt.
+**Think of the last thing you ordered from another country. How many people had to keep a promise before it reached you?**
+
+A supplier proposes a new date. The buyer and the people arranging delivery still have the old one. Which date should everyone plan around, and who gets to confirm the change?
+
+BIXSO is building **Sourcing OS** to help buyers and suppliers work from the same agreement, from setting terms to handling changes during delivery. The aim is to make it clear what changed, who can decide and what both sides should do next. We are exploring how AI might summarise changes or flag missing information for the people who make those decisions.
+
+You can [run the open-source demo](#try-it) on one computer, with fictional data and no accounts. It follows a buyer's request through to acknowledgement of a supplier's quote. **Ever had an order arrive late?** [Tell us what you wish you had known sooner](https://github.com/THANH-DAO-PTY-LTD/BIXSO-Sourcing-OS/issues/new/choose). A fictional example is enough.
+
+![BIXSO Sourcing OS: real demo output of BIXSO Sourcing OS with fictional data](docs/media/bixso-sourcing-os.png)
 
 The rules are in code, not in a spreadsheet:
 
 - **Maker-checker.** The person who submitted a demand, RFQ, award or contract cannot approve it.
-- **Lineage.** An RFQ needs a completed buyer demand. A quotation needs a released RFQ. Each later step needs the one before it to be completed.
+- **Lineage.** An RFQ needs a completed buyer demand. A quotation needs a released RFQ. Where a workflow has a prerequisite, the linked record must reach the required state.
 - **Independent signatures.** A contract countersignature must come from a different person, organisation and role from the first signer.
-- **Organisation isolation.** A record is visible only to the organisations named on it.
-- **Safe retries.** Every write takes an idempotency key and an expected version, so a repeated or stale request cannot apply twice.
+- **Organisation boundaries.** The workflow checks record access against the organisation supplied to it. The local demo has no login and does not verify that identity.
+- **Safe retries.** Workflow transitions use an idempotency key and the expected record version to prevent repeated changes and reject stale updates.
 
 ## Who it's for
 
 - **Builders:** teams building procurement, marketplace or B2B ordering software can reuse the 19 state machines, maker-checker approvals and the receipt chain instead of re-deriving them.
-- **Buyers and suppliers:** read [the 19 flows](#the-19-flows) and tell us which approval step your business actually uses.
+- **Buyers and suppliers:** read [the 19 flows](#the-19-flows) and tell us where your team needs a clearer handoff, approval, or record when an order changes.
 
 <!-- bixso-os-origin:start -->
 ## Where this comes from

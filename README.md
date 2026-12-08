@@ -16,6 +16,18 @@ This open-source repository is a local reference implementation of 19 trade work
 - **Business analysis.** Map each handoff into a workflow with a responsible role, required information and a record of the decision. When a delivery date slips, the workflow should show who can propose a new date, who needs to confirm it and which date is in effect.
 - **AI-assisted work.** BIXSO is exploring how AI could summarise changes, spot missing information and prepare a next step for review. People with the right authority still confirm changes. The local edition runs the workflow rules without an AI service.
 
+## Follow the journey of a bag of coffee
+
+Imagine a Melbourne café orders **100 kg of coffee** from an overseas supplier. The café needs **40 kg by Friday** for a weekend event. A shipping delay pushes the full order back by **seven days**. The supplier offers to send the 40 kg by air for **A$180 extra**, with the remaining 60 kg following later.
+
+**What would you do?** Wait for the full shipment and adjust the menu, or pay extra to keep the weekend plan? Before deciding, the café needs to know which date the supplier can still commit to, who can approve the extra cost, and what both sides will see after they agree.
+
+That decision is what makes sourcing worth exploring. The buyer and supplier see the same delay from different sides. Sourcing OS explores how both can work from one record of the options, the decision and the revised commitment.
+
+*The quantities, dates and costs above are fictional. This story illustrates the wider sourcing problem. The current local demo stops at quotation acknowledgement.*
+
+**Curious how it works?** [Explore the trade workflows](#the-19-flows) or [run the local demo](#try-it). If you have ever waited for an order, booked an event or dealt with a changed delivery date, [share what you would want to know before you decide](https://github.com/THANH-DAO-PTY-LTD/BIXSO-Sourcing-OS/issues/new/choose). A fictional example is enough.
+
 **Work in buying or selling?** [Explore the trade workflows](#the-19-flows) and share a handoff your team handles differently.
 
 **Building software?** [Run the local demo](#try-it) to see how a fictional buyer and supplier move from a request to an acknowledged quotation.

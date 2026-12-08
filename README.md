@@ -1,6 +1,6 @@
 # BIXSO Sourcing OS
 
-![BIXSO Sourcing OS: real demo output of BIXSO Sourcing OS with fictional data](docs/media/bixso-sourcing-os.png)
+**Open-source workflows for buyers and suppliers trading across borders.**
 
 **When a delivery date changes after an order is agreed, do the buyer and supplier both know what changed, who needs to act, and what happens next?**
 
@@ -9,6 +9,18 @@ Cross-border trade asks buyers and suppliers to coordinate across different team
 BIXSO is building **Sourcing OS** to help buyers and suppliers connect and work through cross-border orders together. The goal is to make each step clear: what has been agreed, who has authority to act, and how each side can trace important decisions. Access boundaries, separate approval roles, and traceable action receipts are part of the design.
 
 This open-source repository is a local reference implementation of 19 trade workflows, from setting up an organisation to delivering an order. The demo uses fictional data. We invite buyers, suppliers, and developers to test the rules and share where the workflow falls short, especially when shipping or delivery plans change.
+
+## How BIXSO builds Sourcing OS
+
+- **Business model.** Start with what each side needs from the trade. Buyers need dependable supply and clear terms. Suppliers need clear orders and a way to communicate changes. A shared record makes it easier for both sides to see which commitments still hold.
+- **Business analysis.** Map each handoff into a workflow with a responsible role, required information and a record of the decision. When a delivery date slips, the workflow should show who can propose a new date, who needs to confirm it and which date is in effect.
+- **AI-assisted work.** BIXSO is exploring how AI could summarise changes, spot missing information and prepare a next step for review. People with the right authority still confirm changes. The local edition runs the workflow rules without an AI service.
+
+**Work in buying or selling?** [Explore the trade workflows](#the-19-flows) and share a handoff your team handles differently.
+
+**Building software?** [Run the local demo](#try-it) to see how a fictional buyer and supplier move from a request to an acknowledged quotation.
+
+![BIXSO Sourcing OS: real demo output of BIXSO Sourcing OS with fictional data](docs/media/bixso-sourcing-os.png)
 
 The rules are in code, not in a spreadsheet:
 
